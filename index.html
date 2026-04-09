@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Discos</title>
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <form>
+            <p>Escolha o seu produto</p>
+ 
+            <label class="form-rotulo">
+                <input type="radio" name="produto" id="produto" value="1">
+                System of a Down - Sugar
+            </label><br>
+ 
+             <label class="form-rotulo">
+                <input type="radio" name="produto" value="2">
+                Evanescence - Bring me to Life
+            </label><br>
+ 
+             <label class="form-rotulo">
+                <input type="radio" name="produto" value="3">
+                Falling in Reverse - Good girls Bad guys
+            </label><br>
+ 
+             <label class="form-rotulo">
+                <input type="radio" name="produto" value="4">
+                Type O Negative - I Don't Wanna be Me
+            </label><br>
+ 
+             <label class="form-rotulo">
+                <input type="radio" name="produto" value="5">
+                Limp Bizkit - Break Stuff
+            </label><br>
+ 
+             <label class="form-rotulo">
+                <input type="radio" name="produto" value="6">
+                Skillet - Monster
+            </label><br>
+            
+            <input type="number" id="quantidade" min="1">
+ 
+        <button type="button" onclick="adicionar()">Adicionar ao carrinho</button>
+    
+ 
+    <div class="carrinho">
+        <h2>Carrinho:</h2>
+        <p id="lista"></p>
+        <p id="total"></p>
+    </div>
+ 
+    <div class="finalizarPagamento">
+        <p>Forma de pagamento:</p>
+        <select id="formaPagamento" onchange="verificarPagamento()">
+            <option value=""disabled selected>Selecione</option>
+            <option value="0.1">Pix - 10% de desconto</option>
+            <option value="0.05">Débito - 5% de desconto</option>
+            <option value="0">Crédito - Parcele até 3 vezes</option>
+        </select>
+ 
+        <div id="parcelasContainer" style="display:none;">
+            <p>Parcelas:</p>
+            <select id="parcelas">
+                <option value="" disabled selected>Parcelas:</option>
+                <option value="1">1x</option>
+                <option value="2">2x</option>
+                <option value="3">3x</option>
+            </select>
+        </div>
+ 
+        <button type="button" onclick="finalizar()">Finalizar Compra</button>
+    </div>
+ 
+    <div class="resultados"></div>
+        
+    </main>
+    <script src="srcscript.js"></script>
+</body>
+</html>
